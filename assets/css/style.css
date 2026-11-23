@@ -46,7 +46,9 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* Clip sideways overflow on html as well as body: on its own, body's overflow is handed to the
+   viewport, which phones ignore, so a full-bleed band could widen the page and let it zoom out. */
+html { scroll-behavior: smooth; overflow-x: clip; }
 
 body {
   margin: 0;
@@ -935,11 +937,11 @@ blockquote {
   padding: clamp(32px, 5vw, 64px) 0;
 }
 
-/* One full-width black ground (body clips the overflow), so no seam shows at the column edge */
+/* One full-width black ground, exactly the screen's width (not wider), so no seam shows at the column edge */
 .case-study-end::before {
   content: "";
   position: absolute;
-  inset: 0 -100vmax;
+  inset: 0 calc(50% - 50vw);
   z-index: -1;
   background: var(--black-c);
 }
