@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I turned a dead Meta Portal into our family’s favourite screen, Matthew Brown</title>
+  <meta name="description" content="How a product designer with no engineering background rebuilt a deprecated Meta Portal with Claude: a family photo frame, radio stations and a basketball game designed by his sons.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-logo"><a href="../index.html"><svg class="site-logo-mark" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><circle class="mark-big" cx="69.5" cy="58" r="58"/><circle class="mark-small" cx="11.5" cy="116.5" r="11.5"/></svg>Matthew Brown</a></div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="../index.html#thoughts">&larr; Back to Thoughts</a>
+
+    <div class="case-study-header">
+      <p class="meta">Thoughts &middot; 16 November 2026</p>
+      <h1>I turned a dead Meta Portal into our family’s favourite screen</h1>
+      <p>Our Meta Portal sat in the kitchen as a very expensive clock. I rebuilt it with Claude into a family photo frame with radio stations and a basketball game my sons and I made together.</p>
+    </div>
+
+    <div class="case-study-body">
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/01.jpg" alt="The boys playing the basketball game on the Portal">
+        <figcaption>The finished game, running on the Portal.</figcaption>
+      </figure>
+
+      <h4>The problem</h4>
+      <p>The Portal is a deprecated product. Ours had a good screen, good speakers and a camera, and it used all of that to tell us the time.</p>
+      <p>It was also in the best spot in the house. The kitchen is where our family actually gathers, so a screen there gets seen more than any other.</p>
+      <p>I’m a product designer, not an engineer. I have no computer science background. So the question was simple: could I design the thing I wanted and get it running on hardware nobody supports any more?</p>
+
+      <h4>Starting on paper</h4>
+      <p>I sketched the whole app in my notebook before anything was built. Two states came out of that sketch:</p>
+      <ul>
+        <li><strong>At rest:</strong> a picture-frame screensaver with family photos, the time and the date.</li>
+        <li><strong>In use:</strong> a home page over a family-photo background, with a small number of sections.</li>
+      </ul>
+      <p>Information architecture is the part of design I lean on most, and it mattered here. A kitchen screen gets glanced at, not studied. The home page ended up with three sections: Music, Games and Settings.</p>
+      <p>My sons did the same for the game. They drew two players, a hoop at each end and a scoreboard. They drew the win screen too: a final score of 99 to 100, with the crowd going clap, clap, clap. One page is just a hoop ringed with NBA players’ names.</p>
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/02.jpg" alt="My son drawing the game in his notebook" loading="lazy">
+        <figcaption>Design review, pencil edition.</figcaption>
+      </figure>
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/03.jpg" alt="Pencil sketch of two players, two hoops and a scoreboard" loading="lazy">
+        <figcaption>The game: two players, two hoops and a scoreboard.</figcaption>
+      </figure>
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/04.jpg" alt="Pencil sketch of a scoreboard reading 99 to 100 with the words clap clap clap" loading="lazy">
+        <figcaption>The win screen: 99 to 100, and applause.</figcaption>
+      </figure>
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/05.jpg" alt="Pencil sketch of a basketball hoop surrounded by player names" loading="lazy">
+        <figcaption>The hoop, ringed with NBA players’ names.</figcaption>
+      </figure>
+
+      <h4>What we built</h4>
+      <p>I described the sketches to Claude, it wrote the app, and I installed each build on the Portal from a Mac Mini. Three things shipped.</p>
+      <p><strong>A family photo frame.</strong> The screensaver cycles through our photos with the time and date. The Portal still tells the time. It just has company now.</p>
+      <p><strong>Radio stations.</strong> The Music page has a card for each station we love: triple j, PBS 106.7 FM Melbourne, KEXP, WFUV and KUTX 98.9. Each opens its own player with station artwork, play, pause and back.</p>
+      <figure class="case-study-figure">
+        <img src="../assets/images/thoughts/meta-portal/06.jpg" alt="Testing the KEXP radio player on the Portal at my desk" loading="lazy">
+        <figcaption>Testing the KEXP player at my desk, with supervision.</figcaption>
+      </figure>
+      <p><strong>A basketball game, built with my sons.</strong> You touch the ball and slide it up through the hoop, with a strength meter to judge the shot. It wears New York Knicks colours. The boys designed it in pencil first, and their sketches were the brief.</p>
+
+      <h4>What broke</h4>
+      <p>Music took three attempts.</p>
+      <ol>
+        <li><strong>Apple Music.</strong> It installed and played. Then it crashed the Portal into its recovery screen mid-song. That was the end of Apple Music.</li>
+        <li><strong>The TuneIn app.</strong> The next idea was a tile that opened TuneIn for radio.</li>
+        <li><strong>Radio built into the app.</strong> In the end I dropped third-party apps and put the stations straight into our own Music page.</li>
+      </ol>
+      <p>The third version is the best one, and I only got there because the first failed. We never needed a whole music service in the kitchen. We needed five stations, one tap away.</p>
+
+      <h4>What I took from it</h4>
+      <ul>
+        <li><strong>A designer can ship now.</strong> I went from a notebook sketch to software running on real hardware without writing the code myself. The design thinking was still the work.</li>
+        <li><strong>Constraints make better products.</strong> Old hardware said no to Apple Music, and the answer it forced was simpler and more ours.</li>
+        <li><strong>Kids make good designers.</strong> Building the game with my sons was the best part. They drew it on paper, and then they were playing it.</li>
+        <li><strong>Deprecated doesn’t mean done.</strong> There’s a lot of good hardware in drawers and on kitchen benches, waiting for a second job.</li>
+      </ul>
+      <p>If you have an old device gathering dust, what would you turn it into?</p>
+    </div>
+    <div class="case-study-end">
+      <a class="back-link" href="../index.html#thoughts">&larr; Back to Thoughts</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Matthew Brown. <a href="https://www.linkedin.com/pub/matthew-brown/22/430/207">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
