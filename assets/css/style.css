@@ -912,6 +912,39 @@ blockquote {
   letter-spacing: 0.2em;
 }
 
+/* Thoughts (bottom of home): blog posts as work cards, newest first; wide screens put the image beside the copy */
+.home-thoughts { scroll-margin-top: 64px; }
+
+.thoughts-list { display: grid; gap: var(--space-5); }
+
+.thought-card:last-child { border-bottom: 1px solid var(--rule-dark); padding-bottom: var(--space-3); }
+
+.thought-card .thought-date {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  margin: 0 0 var(--space-1);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-deep);
+}
+
+.thought-card h3 { grid-row: 2; }
+.thought-card .card-body::after { grid-row: 2; }
+.thought-card .meta { max-width: var(--measure); margin-top: var(--space-1); }
+
+@media (min-width: 721px) {
+  .thought-card {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: var(--space-4);
+    align-items: start;
+  }
+
+  .thought-card .card-body { padding-top: 0; }
+}
+
 /* ---------- Case study page ---------- */
 
 .back-link {
