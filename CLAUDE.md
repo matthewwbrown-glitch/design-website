@@ -45,7 +45,7 @@ All design tokens (colors, spacing, type scale) live in `assets/css/style.css` a
 
 ## Design system: "Signal" (since 2026-10-22)
 
-Matthew's locked-in look, inspired by michaelcobra.com and filtered through Bauhaus / Rams / Vignelli. Reference: the "Signal" Design System artifact on claude.ai.
+Matthew's locked-in look, inspired by michaelcobra.com and filtered through Bauhaus / Rams / Vignelli. Reference: the "Matthew Brown Design" design system artifact on claude.ai (https://claude.ai/artifact/BJ3Pt55UsYpPbKm8pUeM2Y), synced from `assets/css/style.css` at 0f265ea on 2026-12-11. It holds the tokens, the site's own stylesheet and a component library built from the site's real markup and class names, so use it to look up a component before building something new. The older "Signal" artifact is the original October brief; where the two differ, the code and the Matthew Brown Design system win (brush-stroke underlines, grounds set by section classes rather than `data-theme`, no stat callout or project row). If you change tokens or components here, mention that the design system needs a re-sync.
 
 - **Colour is the ground.** Four Pantone colours: Black C `#2D2926`, Bright White 11-0601 TPX `#F4F5F0`, Beige 14-1118 TPX `#D5BA98`, Neutral Gray 17-4402 TPX `#8E918F`. Whole sections are black, white or beige; nothing inside them is boxed or shadowed.
 - **Beige is the one callout** (a single word in a headline, e.g. `<span class="accent">shipped.</span>`), and only on black (7.8:1). Never beige text on white (1.7:1). Neutral Gray is muted text on black only; on white use `--gray-deep` `#5F625F`, on beige `--umber` `#4A4744`.
